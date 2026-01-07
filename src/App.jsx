@@ -1,10 +1,15 @@
 import React from "react";
+import AddTodo from "./components/AddTodo";
+import Todos from "./components/Todos";
 
 const App = () => {
     return (
-        <>
-            <h1 className="text-center text-2xl py-3">Bismillah</h1>
-        </>
+        <div className="h-screen w-full mt-10">
+            <div className=" overflow-hidden rounded-lg ring ring-gray-400 p-2  w-xl mx-auto">
+                <AddTodo />
+                <Todos />
+            </div>
+        </div>
     );
 };
 
